@@ -1,0 +1,22 @@
+{
+  "source": "scada",
+  "fs_method": "rfi",
+  "selected_features": [
+    "Fwd IAT Std",
+    "Idle Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Flow IAT Max",
+    "Idle Max"
+  ],
+  "best_xgb_params": {
+    "n_estimators": 100,
+    "max_depth": 5,
+    "learning_rate": 0.011240768803005551,
+    "subsample": 0.9637281608315128,
+    "colsample_bytree": 0.7035119926400067,
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "n_jobs": -1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source": "scada",
+  "fs_method": "pca",
+  "selected_features": [
+    "PC1",
+    "PC2",
+    "PC3",
+    "PC4",
+    "PC5",
+    "PC6"
+  ],
+  "best_xgb_params": {
+    "n_estimators": 214,
+    "max_depth": 4,
+    "learning_rate": 0.05748924681991978,
+    "subsample": 0.836965827544817,
+    "colsample_bytree": 0.6185801650879991,
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "n_jobs": -1
+  }
+}

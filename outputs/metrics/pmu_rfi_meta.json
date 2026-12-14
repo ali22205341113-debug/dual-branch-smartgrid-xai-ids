@@ -1,0 +1,22 @@
+{
+  "source": "pmu",
+  "fs_method": "rfi",
+  "selected_features": [
+    "R3-PA6:IH",
+    "R2-PA6:IH",
+    "R3-PA2:VH",
+    "R4-PM5:I",
+    "R4-PA2:VH",
+    "R2-PM5:I"
+  ],
+  "best_xgb_params": {
+    "n_estimators": 84,
+    "max_depth": 7,
+    "learning_rate": 0.24972007045340916,
+    "subsample": 0.6815914732797944,
+    "colsample_bytree": 0.8134336057073642,
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "n_jobs": -1
+  }
+}

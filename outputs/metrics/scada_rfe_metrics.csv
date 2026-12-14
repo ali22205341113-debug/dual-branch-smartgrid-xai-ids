@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,specificity,f1_score
+RandomForest (Supervised),1.0,1.0,1.0,1.0,1.0
+ExtraTrees (Supervised),1.0,1.0,1.0,1.0,1.0
+XGBoost-Optuna (Supervised),1.0,1.0,1.0,1.0,1.0
+IsolationForest (Unsupervised),0.95625,0.9195402298850575,1.0,0.9125,0.9580838323353293
